@@ -1,0 +1,9 @@
+Solution files: submission.py plus helper modules (LateralController.py, ThrottleController.py, SectionStats.py, SpeedData.py, WaypointLine.py, respawn_guard.py) and data in competition_code/waypoints/. 
+
+No additional packages or setup are required.
+
+Run competition_runner.py from competition_code as usual. 
+
+Tested on Windows with Monza Map v1.1 and CARLA 0.9.12.
+
+Baseline: this solution builds on the Fall 2025 ROAR champion code, MightyMark3/ROAR_1_S25 (https://github.com/MightyMark3/ROAR_1_S25), with our own changes added on top.
